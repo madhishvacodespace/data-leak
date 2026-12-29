@@ -1,0 +1,6 @@
+{
+  "name": "SecureVault – Secure Data Management System",
+  "description": "RSA-encrypted cloud data management console with key management, access control, trusted authority verification, leakage monitoring, and live audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
